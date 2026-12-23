@@ -1,12 +1,16 @@
 # 과학 시뮬레이터
 
-GitHub Pages용 단일 HTML 수업 자료 13종과 별도 저장소의 시뮬레이터 3종을 연결하는 수업 자료 목록입니다.
+GitHub Pages용 단일 HTML 수업 자료 14종과 별도 저장소의 시뮬레이터 3종을 연결하는 수업 자료 목록입니다.
 
 로컬에서 `docs/index.html`을 열어 목록을 확인합니다. 각 시뮬레이터는 개별 폴더의 `index.html`로도 열 수 있습니다.
 
 ## 게시할 때
 
 저장소 이름은 `science-simulators`입니다. 게시 전 실제 전송할 파일과 Git 이력의 개인정보 및 비밀정보를 검사합니다. GitHub Pages에서 브랜치 게시를 선택하고 게시 폴더를 `/docs`로 설정합니다. 새 주소는 `https://mananin42.github.io/science-simulators/<폴더명>/` 형식입니다. 배포된 주소를 확인한 뒤 구글시트에 등록합니다.
+
+## 화학 반응의 세계 통합 시뮬레이터
+
+`docs/chemical-reaction-world/index.html`에서 산·염기, 산화·환원, 전기 분해, 탄소 화합물 전 단원을 하나의 단일 HTML 웹앱으로 통합 탐구합니다. 외부 라이브러리나 CDN 없이 오프라인으로 실행됩니다.
 
 ## 물질과 에너지 통합 시뮬레이터
 
